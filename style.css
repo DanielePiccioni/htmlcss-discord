@@ -5,13 +5,14 @@
 }
 
 .container {
+  width: 65%;
   margin: 0 auto;
   padding: 0 20px;
 }
 
 .head {
   width: 100%;
-  background: #5865f2 url("./img/jumbo.png") no-repeat center/cover;
+  background: #3161e0;
   color: white;
   min-height: 500px;
   display: flex;
@@ -22,7 +23,16 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0;
+  padding: 20px 0;
+}
+
+.hero {
+  background: url("./img/jumbo.png") no-repeat center/cover;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  color: white;
+  text-align: center;
 }
 
 .menu {
@@ -58,7 +68,7 @@
 }
 
 .head-content h1 {
-  font-size: 3rem;
+  font-size: 4rem;
   font-weight: 800;
   margin-bottom: 20px;
 }
@@ -93,8 +103,9 @@
 }
 
 .btn.blue {
-  background: black;
+  background: #8ea1e1;
   color: white;
+    font-size: 1.2rem;
 }
 
 .feature {
@@ -115,9 +126,11 @@
 
 .feature .text h2 {
   margin-bottom: 20px;
+  font-size: 3rem;
 }
 
 .feature .text p {
+  font-size: 1.3rem;
   line-height: 1.6;
 }
 
@@ -138,10 +151,13 @@
 
 .big-feature h2 {
   margin-bottom: 20px;
+  font-size: 3rem;
 }
 
 .big-feature p {
   margin-bottom: 40px;
+  font-size: 1.3rem;
+  line-height: 1.6;
 }
 
 .big-feature img {
@@ -152,13 +168,24 @@
 
 .call-to-action h3 {
   margin-bottom: 20px;
+  background-image: url("./img/stars.svg");
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: contain;
+  padding-top: 40px;
+  font-size: 2.5rem;
 }
 
-.text{
+.call-to-action a {
+  display: inline-block;
+  margin-top: 20px; 
+}
+
+.text {
   color: black;
 }
 
-.background{
+.background {
   background-color: white;
 }
 
@@ -167,6 +194,7 @@
   color: white;
   padding: 60px 0;
 }
+
 .footer-top {
   display: flex;
   justify-content: space-between;
@@ -175,27 +203,41 @@
   gap: 60px;
   margin-bottom: 40px;
 }
+
 .footer-brand {
   flex: 1;
 }
+
+.footer-brand h3 {
+  color: #8ea1e1;
+  font-size: 2.2rem;
+}
+
 .links {
   display: flex;
   gap: 80px;
   flex-wrap: wrap;
 }
+
 .links h4 {
   margin-bottom: 10px;
+  color: #8ea1e1;
+  font-size: 1.1rem;
+
 }
+
 .links a {
   display: block;
   color: #bbb;
   text-decoration: none;
   margin-bottom: 8px;
-  font-size: 14px;
+  font-size: 1.1rem;
 }
+
 .links a:hover {
   text-decoration: underline;
 }
+
 .footer-bottom {
   display: flex;
   justify-content: space-between;
